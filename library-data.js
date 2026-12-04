@@ -1,0 +1,1 @@
+window.AB_LIBRARY=[["notes", "Colinha das notas", "Note cheat sheet"], ["mnemonics", "Macetes das cifras", "Note mnemonics"], ["strings", "As seis cordas", "Six strings"], ["fretboard", "Notas no braço", "Fretboard notes"], ["fingers", "Meus dedos e PIMA", "Fingers and PIMA"], ["diagrams", "Diagramas de acordes", "Chord diagrams"]];

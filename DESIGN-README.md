@@ -1,0 +1,2 @@
+# Acoustic Design — LAB 7
+Base: Journey LAB 6. Alterações: menu inferior abaixo de 900 px, menu lateral a partir de 900 px; ícones vetoriais; cabeçalho maior; português em primeiro plano nas traduções estáticas; ajustes de espaçamento e cache atualizado. Dados e regras do Core preservados. Fontes externas ainda dependem de internet, com alternativas locais. Teste visual não realizado: Chromium bloqueou a navegação file://. Validar em servidor HTTPS, incluindo modo offline.
