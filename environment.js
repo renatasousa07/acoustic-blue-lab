@@ -1,0 +1,2 @@
+// QAS only: never reads or writes unprefixed production keys.
+(()=>{const prefix='acoustic-blue:qas:';window.ABStorage={getItem:k=>localStorage.getItem(prefix+k),setItem:(k,v)=>localStorage.setItem(prefix+k,v),removeItem:k=>localStorage.removeItem(prefix+k)};})();
